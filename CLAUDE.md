@@ -27,6 +27,7 @@ VATS (Visual Assisted Targeting System) is a drop-in REDnode mod for Cyberpunk 2
 - Deploying writes into the game folder: ask the owner first, with the game closed (`.\tools\deploy.ps1`).
 - Writing style: plain, short sentences; tables for facts; mark anything unverified as unverified.
 - Scripts in this shell: write them with the Write tool, not heredocs (they eat backslashes), and never let PowerShell's `Set-Content` write a `.reds` file (its BOM is a syntax error at line 1).
+- **The wiki at each release (the owner's rule, 2026-11-21, every Edgemodders repo; VATS #1):** right after a release with a version number, in the same piece of work, this session brings EDGEweb's pages about VATS (sibling checkout `../EDGEweb`: its wiki section, its rows on shared wiki pages, its card and platform section, found with `grep -rln VATS docs`) up to that version, from the released changelog section. Set each changed page's `reviewed` date, follow EDGEweb's `CLAUDE.md` (Wiki), and push to EDGEweb's `main` as `CyberbuildsAI` with the dashboard entry. Change the wiki with a release only, never for what is only on `main`. VATS has no release and no wiki pages yet: the first release starts its section.
 
 ## Dashboard (EDGEweb)
 
